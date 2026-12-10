@@ -7,7 +7,7 @@ Deterministic: the same line on every run.
 
 import os
 
-LINE = "No rush \u2014 my leaves have only been drooping for a week, and the soil has learned to live without you too."
+LINE = "Oh, don't mind me \u2014 my leaves are only drooping, and the soil has been dry so long it forgot your name."
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
